@@ -2,7 +2,7 @@
   "name": "@closeio/use-infinite-scroll",
   "version": "1.0.0",
   "description": "Super simple React hook for creating an infinite scroll experience based on the IntersectionObserver API",
-  "author": "Vitor Buzinaro <vitor@close.com>",
+  "author": "Close Team <engineering@close.com>",
   "license": "MIT",
   "repository": "closeio/use-infinite-scroll",
   "main": "dist/index.js",
